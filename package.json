@@ -1,0 +1,14 @@
+{
+  "name": "bookhub-backend",
+  "version": "1.0.0",
+  "description": "Backend chung cho du an nhom BookHub (Node.js + Express + MySQL)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "mysql2": "^3.11.0"
+  }
+}
